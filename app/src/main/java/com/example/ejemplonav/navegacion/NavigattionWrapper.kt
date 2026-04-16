@@ -9,7 +9,7 @@ import com.example.ejemplonav.ui.VistaDetalles
 import com.example.ejemplonav.ui.VistaHome
 import com.example.ejemplonav.ui.VistaLogin
 import com.example.ejemplonav.ui.VistaOtro
-import kotlin.reflect.typeOf
+
 
 @Composable
 fun NavigationWrapper() {
@@ -28,8 +28,8 @@ fun NavigationWrapper() {
             val detail: Detail = backStackEntry.toRoute()
             VistaDetalles(name = detail.name,
                 navigateBack = {
-                    //navController.popBackStack(Login,false)
-                    navController.navigateUp()
+                    navController.popBackStack(Login,false)
+                    //navController.navigateUp()
                     //navController.navigateUp()
                     },
                 navigateToSettings = {navController.navigate(Otro)})

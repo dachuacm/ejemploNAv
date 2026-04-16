@@ -1,7 +1,5 @@
 package com.example.ejemplonav.navegacion
 
-import android.os.Bundle
-import android.os.Parcelable
 import kotlinx.serialization.Serializable
 
 @Serializable
